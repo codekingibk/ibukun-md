@@ -1,0 +1,30 @@
+{
+  "botName": "IBUKUN MD",
+  "prefix": ".",
+  "ownerName": "Ibukun",
+  "ownerNumber": "",
+  "botNumber": "",
+  "description": "Advanced multi-device WhatsApp assistant with a modern web control room.",
+  "website": "",
+  "thumbnail": "",
+  "thumbnailvid": "",
+  "music": "",
+  "welcomeBg": "",
+  "goodbyeBg": "",
+  "stickerPack": "IBUKUN MD",
+  "stickerAuthor": "Crafted by Ibukun",
+  "scriptUrl": "",
+  "timezone": "Africa/Lagos",
+  "publicMode": true,
+  "autoTyping": false,
+  "autoRecord": false,
+  "autoRead": false,
+  "autoReact": true,
+  "autoReactStatus": false,
+  "autoBlockCalls": false,
+  "channelSecurity": false,
+  "dashboard": {
+    "autoRestart": true,
+    "logRetention": 1200
+  }
+}

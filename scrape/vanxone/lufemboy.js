@@ -1,0 +1,35 @@
+function cekfemboy(nama) {
+    try {
+        if (!nama) throw new Error("Please enter your name first!");
+        
+        const percent = Math.floor(Math.random() * 101);
+        let desc = '';
+        let imgUrl = '';
+        
+        if (percent < 20) {
+            desc = "What a guy! 😎";
+            imgUrl = 'https://cek-seberapa-femboy.vercel.app/img/normal.gif';
+        } else if (percent < 40) {
+            desc = 'Ada aura lembutnya dikit~ 🌸';
+            imgUrl = 'https://cek-seberapa-femboy.vercel.app/img/dibwh40.gif';
+        } else if (percent < 60) {
+            desc = 'Lumayan femboy 😘';
+            imgUrl = 'https://cek-seberapa-femboy.vercel.app/img/dibwh60.gif';
+        } else if (percent < 80) {
+            desc = 'Femboy sejati 💅✨';
+            imgUrl = 'https://cek-seberapa-femboy.vercel.app/img/dibwh80.gif';
+        } else {
+            desc = 'FEMBOY DEWA 🔥💖';
+            imgUrl = 'https://cek-seberapa-femboy.vercel.app/img/femboyyyy.gif';
+        }
+        
+        return {
+            hasil: `${nama}, you ${percent}% femboy!, ${desc}`,
+            gif: imgUrl
+        };
+    } catch (error) {
+        throw new Error(error.message);
+    }
+}
+
+module.exports = cekfemboy

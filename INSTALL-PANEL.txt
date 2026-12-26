@@ -1,0 +1,38 @@
+INSTALLING ON A LOW-RAM PANEL (target peak RAM under 400 MB)
+=============================================================
+
+Avoid a single plain "npm install" on tiny panels. IBUKUN MD has 90+
+packages; installing them in one npm process can spike RAM and trigger an
+OOM kill / bad gateway on small containers.
+
+Run the batched installer in the panel terminal:
+
+  bash install-panel.sh
+
+How it works:
+- Dependencies are installed in small batches (8-10 packages each), every
+  batch with its own npm process, npm heap capped at 160 MB and downloads
+  limited to one socket. Peak RAM does not stack up.
+- This installs everything the bot and the dashboard server need, including
+  express, socket.io and socket.io-client.
+- Puppeteer / Playwright / skia-canvas / puppeteer-real-browser live in
+  optionalDependencies and are NOT installed by this script (Chromium alone
+  is hundreds of MB). Browser- and skia-based features stay disabled while
+  the bot and dashboard run normally.
+- cantarelllaa (the WhatsApp library) is installed straight from the local
+  .tgz with its own dependency set.
+- The canvas and ffmpeg binaries are rebuilt/downloaded last, one at a time.
+- Approximate result on a small assistant server: peak RAM around 370 MB,
+  node_modules around 576 MB on disk, duration roughly 5 minutes with a
+  warm npm cache. Larger disk usage is expected.
+
+After it finishes:
+  npm run dashboard
+
+The dashboard is prebuilt (dashboard/public). If you change the React UI,
+rebuild it once with:
+  npm install --prefix dashboard/web
+  npm run build:ui
+
+If you want the browser features too (make sure the panel has spare RAM):
+  npm install --include=optional

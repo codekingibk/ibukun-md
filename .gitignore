@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+dashboard/web/node_modules/
+
+# Environment / secrets (keep the template)
+.env
+.env.*
+!.env.example
+
+# WhatsApp session credentials and local runtime state
+sessions/
+session/
+*.session
+database/backups/
+database/dashboard/auth.json
+database/dashboard/audit.json
+database/dashboard/*.tmp
+database/*.tmp
+
+# Build / install scratch
+.install-tmp/
+.cache/
+tmp/
+temp/
+output/
+*.log
+npm-debug.log*
+yarn-error.log*
+*.bak
+*.pre-i18n.bak
+*.orig
+*.rej
+
+# Tooling / OS
+.vercel/
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

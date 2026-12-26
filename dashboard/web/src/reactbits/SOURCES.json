@@ -1,0 +1,112 @@
+{
+  "source": "https://reactbits.dev",
+  "registry": "https://reactbits.dev/r/<Name>-JS-CSS.json",
+  "retrievedAt": "2026-12-25T20:12:51.617Z",
+  "files": [
+    {
+      "component": "Aurora",
+      "path": "Aurora.css",
+      "file": "src/reactbits/Aurora/Aurora.css"
+    },
+    {
+      "component": "Aurora",
+      "path": "Aurora.jsx",
+      "file": "src/reactbits/Aurora/Aurora.jsx"
+    },
+    {
+      "component": "Silk",
+      "path": "Silk.css",
+      "file": "src/reactbits/Silk/Silk.css"
+    },
+    {
+      "component": "Silk",
+      "path": "Silk.jsx",
+      "file": "src/reactbits/Silk/Silk.jsx"
+    },
+    {
+      "component": "Particles",
+      "path": "Particles.css",
+      "file": "src/reactbits/Particles/Particles.css"
+    },
+    {
+      "component": "Particles",
+      "path": "Particles.jsx",
+      "file": "src/reactbits/Particles/Particles.jsx"
+    },
+    {
+      "component": "SplitText",
+      "path": "SplitText/SplitText.jsx",
+      "file": "src/reactbits/SplitText/SplitText.jsx"
+    },
+    {
+      "component": "ShinyText",
+      "path": "ShinyText.css",
+      "file": "src/reactbits/ShinyText/ShinyText.css"
+    },
+    {
+      "component": "ShinyText",
+      "path": "ShinyText.jsx",
+      "file": "src/reactbits/ShinyText/ShinyText.jsx"
+    },
+    {
+      "component": "GradientText",
+      "path": "GradientText.css",
+      "file": "src/reactbits/GradientText/GradientText.css"
+    },
+    {
+      "component": "GradientText",
+      "path": "GradientText.jsx",
+      "file": "src/reactbits/GradientText/GradientText.jsx"
+    },
+    {
+      "component": "CountUp",
+      "path": "CountUp/CountUp.jsx",
+      "file": "src/reactbits/CountUp/CountUp.jsx"
+    },
+    {
+      "component": "BlurText",
+      "path": "BlurText/BlurText.jsx",
+      "file": "src/reactbits/BlurText/BlurText.jsx"
+    },
+    {
+      "component": "SpotlightCard",
+      "path": "SpotlightCard.css",
+      "file": "src/reactbits/SpotlightCard/SpotlightCard.css"
+    },
+    {
+      "component": "SpotlightCard",
+      "path": "SpotlightCard.jsx",
+      "file": "src/reactbits/SpotlightCard/SpotlightCard.jsx"
+    },
+    {
+      "component": "StarBorder",
+      "path": "StarBorder.css",
+      "file": "src/reactbits/StarBorder/StarBorder.css"
+    },
+    {
+      "component": "StarBorder",
+      "path": "StarBorder.jsx",
+      "file": "src/reactbits/StarBorder/StarBorder.jsx"
+    },
+    {
+      "component": "SpecularButton",
+      "path": "SpecularButton.css",
+      "file": "src/reactbits/SpecularButton/SpecularButton.css"
+    },
+    {
+      "component": "SpecularButton",
+      "path": "SpecularButton.jsx",
+      "file": "src/reactbits/SpecularButton/SpecularButton.jsx"
+    },
+    {
+      "component": "AnimatedContent",
+      "path": "AnimatedContent/AnimatedContent.jsx",
+      "file": "src/reactbits/AnimatedContent/AnimatedContent.jsx"
+    },
+    {
+      "component": "FadeContent",
+      "path": "FadeContent/FadeContent.jsx",
+      "file": "src/reactbits/FadeContent/FadeContent.jsx"
+    }
+  ]
+}

@@ -353,14 +353,14 @@ export function ConfigView() {
           <span className={`small cfg-dirty ${dirtyCount ? 'dirty' : ''}`} aria-live="polite">
             {dirtyCount ? `${dirtyCount} unsaved change${dirtyCount === 1 ? '' : 's'}` : 'No unsaved changes'}
           </span>
-          <button type="button" className="btn btn-ghost btn-sm" onClick={onReload} disabled={reloading || saving}>
-            {reloading ? <Spinner size={14} /> : <Icon name="refresh" size={14} />} Reload from disk
+          <button type="button" className="btn btn-ghost btn-sm" onClick={onReload} disabled={reloading || saving} aria-label="Reload from disk">
+            {reloading ? <Spinner size={14} /> : <Icon name="refresh" size={14} />} <span className="hide-sm">Reload from disk</span><span className="show-sm">Reload</span>
           </button>
-          <button type="button" className="btn btn-ghost btn-sm" onClick={onDiscard} disabled={!dirtyCount || saving}>
-            Discard changes
+          <button type="button" className="btn btn-ghost btn-sm" onClick={onDiscard} disabled={!dirtyCount || saving} aria-label="Discard changes">
+            <span className="hide-sm">Discard changes</span><span className="show-sm">Discard</span>
           </button>
-          <button type="submit" className="btn btn-primary btn-sm" disabled={saving}>
-            {saving ? <Spinner size={14} /> : <Icon name="check" size={14} />} {saving ? 'Saving…' : 'Save changes'}
+          <button type="submit" className="btn btn-primary btn-sm" disabled={saving} aria-label="Save changes">
+            {saving ? <Spinner size={14} /> : <Icon name="check" size={14} />} <span className="hide-sm">{saving ? 'Saving…' : 'Save changes'}</span><span className="show-sm">{saving ? 'Saving…' : 'Save'}</span>
           </button>
         </div>
       </form>
